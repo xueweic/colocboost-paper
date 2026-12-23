@@ -32,6 +32,10 @@ This section provides a summary of the simulation notebooks that implement diffe
 
 - **Comparison with OPERA**: Implements the original OPERA design for benchmark comparisons and methodological validation.
 
+- **Correlated Phenotypes (AR(1) residual correlation)**: Simulates phenotypes with residual correlation across traits following an AR(1) model, $\rho \in \{0.3, 0.5, 0.7, 0.9\}$, and runs ColocBoost on them.
+
+- **COLOC Prior Comparison**: Runs COLOC (V5) with different prior colocalization probabilities $p_{12}$ on the two-trait simulations.
+
 Part of the data needed is provided in the **Data** folder.
 
 

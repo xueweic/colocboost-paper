@@ -19,6 +19,8 @@ chapters:
       - file: Simulation_Studies/9_FineBoost
       - file: Simulation_Studies/10_Run_OPERA
       - file: Simulation_Studies/11_Run_OPERA_Original_Proportion
+      - file: Simulation_Studies/12_Correlated_pheno_AR1
+      - file: Simulation_Studies/14_Prior_Difference
       
   - file: Data_Applications/index
 
@@ -81,5 +83,9 @@ chapters:
       - file: Supplementary_Figures/Supplementary_Figure_S12/Figure_S12
       - file: Supplementary_Figures/Supplementary_Figure_S13/Figure_S13
       - file: Supplementary_Figures/Supplementary_Figure_S14/Figure_S14
+      - file: Supplementary_Figures/Supplementary_Figure_S15/Figure_S15
+      - file: Supplementary_Figures/Supplementary_Figure_S16/Figure_S16
+      - file: Supplementary_Figures/Supplementary_Figure_S17/Figure_S17
+      - file: Supplementary_Figures/Supplementary_Figure_S18/Figure_S18
 
       
