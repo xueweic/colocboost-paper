@@ -1,0 +1,1607 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Run OPERA &#8212; ColocBoost manuscript resources</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=9c3e77be" />
+    <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="../_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
+
+    <script src="../_static/documentation_options.js?v=9eb32ce0"></script>
+    <script src="../_static/doctools.js?v=9a2dae69"></script>
+    <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../_static/copybutton.js?v=f281be69"></script>
+    <script src="../_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script>let toggleHintShow = 'Click to show';</script>
+    <script>let toggleHintHide = 'Click to hide';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="../_static/togglebutton.js?v=b8b12719"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script async="async" src="../_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
+    <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'Simulation_Studies/10_Run_OPERA';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="Comparison with OPERA" href="11_Run_OPERA_Original_Proportion.html" />
+    <link rel="prev" title="FineBoost (single trait ColocBoost)" href="9_FineBoost.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="../_static/searchtools.js"></script>
+    <script src="../_static/language_data.js"></script>
+    <script src="../searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search..."
+         aria-label="Search..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../README.html">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">ColocBoost manuscript resources</p>
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        <ul class="current nav bd-sidenav">
+<li class="toctree-l1 current active has-children"><a class="reference internal" href="index.html">Simulation Studies</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="0_Schematics_Simulation.html">Simulation Schematics</a></li>
+<li class="toctree-l2"><a class="reference internal" href="1_Phenotype_Simulation.html">Phenotype Data Simulation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="2_Run_ColocBoost.html">Run ColocBoost</a></li>
+<li class="toctree-l2"><a class="reference internal" href="3_Other_Colocalization_Methods.html">Other Colocalization Methods</a></li>
+<li class="toctree-l2"><a class="reference internal" href="4_Result_Summary.html">Colocalization Result Summary</a></li>
+<li class="toctree-l2"><a class="reference internal" href="5_Secondary_Simulation.html">Secondary Simulations</a></li>
+<li class="toctree-l2"><a class="reference internal" href="7_Correlated_Simulation.html">Correlated Phenotypes Simulation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="6_GWAS_Simulation.html">Weaker Signal Simulation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="8_Null_Simulation.html">Null Simulation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="9_FineBoost.html">FineBoost (single trait ColocBoost)</a></li>
+<li class="toctree-l2 current active"><a class="current reference internal" href="#">Run OPERA</a></li>
+<li class="toctree-l2"><a class="reference internal" href="11_Run_OPERA_Original_Proportion.html">Comparison with OPERA</a></li>
+<li class="toctree-l2"><a class="reference internal" href="12_Correlated_pheno_AR1.html">Correlated phenotypes - AR1</a></li>
+
+
+
+
+
+
+<li class="toctree-l2"><a class="reference internal" href="14_Prior_Difference.html">Run coloc with different priors - will there be differences?</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1"><a class="reference internal" href="../Data_Applications/index.html">Data Application</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../Main_Figures/index.html">Main Figures</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../Main_Figures/Figure_2/index.html">Figure 2</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../Main_Figures/Figure_2/Figure_2a.html">Figure 2a. Statistical power and False Discovery Rate (FDR) comparisons.</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../Main_Figures/Figure_2/Figure_2b.html">Figure 2b. Representative simulation examples.</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../Main_Figures/Figure_2/Figure_2c.html">Figure 2c. Variant‐level precision‐recall curves.</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../Main_Figures/Figure_2/Figure_2d.html">Figure 2d. Statistical power and False Discovery Rate (FDR) comparisons.</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../Main_Figures/Figure_2/Figure_2e.html">Figure 2e. Statistical power and False Discovery Rate (FDR) comparisons.</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../Main_Figures/Figure_3/index.html">Figure 3</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../Main_Figures/Figure_3/Figure_3a.html">Figure 3a. Colocalization patterns across three different molecular trait modalities (expression, splicing, protein abundance).</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../Main_Figures/Figure_3/Figure_3b.html">Figure 3b. Distribution of the number of 95% CoSs corresponding to the different numbers of colocalized traits per locus.</a></li>
+
+<li class="toctree-l3"><a class="reference internal" href="../Main_Figures/Figure_3/Figure_3c.html">Figure 3c. UpSet plot summarizing the colocalization patterns across 6 pseudo-bulk brain cell-type eQTL data.</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../Main_Figures/Figure_3/Figure_3d.html">Figure 3d. Cell-type specific colocalization versus fine-mapping eQTL.</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../Main_Figures/Figure_3/Figure_3e.html">Figure 3e. Significantly enriched KEGG pathways.</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../Main_Figures/Figure_3/Figure_3f.html">Figure 3f. Homogeneity in causal effect directions.</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../Main_Figures/Figure_3/Figure_3g.html">Figure 3g. Empirical distribution of the number of 95% CoS versus the size of the CoS.</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../Main_Figures/Figure_3/Figure_3h.html">Figure 3h. Distribution of the number of CoSs per gene.</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../Main_Figures/Figure_3/Figure_3i.html">Figure 3i. Shared cell-types in primary CoS and secondary CoS.</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../Main_Figures/Figure_4/index.html">Figure 4</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../Main_Figures/Figure_4/Figure_4a.html">Figure 4a. Variant set -level Excess-of-overlap (EOO) analysis.</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../Main_Figures/Figure_4/Figure_4b.html">Figure 4b. Variant set -level Excess-of-overlap (EOO) analysis in bulk region.</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../Main_Figures/Figure_4/Figure_4c.html">Figure 4c. Variant set -level Excess-of-overlap (EOO) analysis in cell types.</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../Main_Figures/Figure_4/Figure_4d.html">Figure 4d. Microglia-specific eQTL colocalization in FCGR2A.</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../Main_Figures/Figure_4/Figure_4e.html">Figure 4d. Multiple xQTL colocalization in SUOX.</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../Main_Figures/Figure_5/index.html">Figure 5</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../Main_Figures/Figure_5/Figure_5abc.html">Figure 5abc. Disease heritability analyses of variant-level functional annotations derived from ColocBoost.</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../Main_Figures/Figure_5/Figure_5d.html">Figure 5d. Standardized effect sizes of the MaxVCP-xQTL and an analogous score based on the HyPrColoc method.</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../Main_Figures/Figure_6/index.html">Figure 6</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../Main_Figures/Figure_6/Figure_6a.html">Figure 6a. UpSet plot comparison.</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../Main_Figures/Figure_6/Figure_6b.html">Figure 6b. Scatter plot across variants in terms of the magnitude of quantile-matched z-scores.</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../Main_Figures/Figure_6/Figure_6c.html">Figure 6c. Distribution of distances from the gene TSS for CoS.</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../Main_Figures/Figure_6/Figure_6d.html">Figure 6d. Precision-recall analysis compared with ENCODE-rE2G links.</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../Main_Figures/Figure_6/Figure_6e.html">Figure 6e. UpSet plot for AD-xQTL colocalization.</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../Main_Figures/Figure_6/Figure_6f.html">Figure 6f. Manhattan plot of variant level MaxVCP from ColocBoost.</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../Main_Figures/Figure_6/Figure_6g.html">Figure 6g. Microglia-specific eQTL colocalization in BLNK.</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../Main_Figures/Figure_6/Figure_6h.html">Figure 6h. Colocalization across multiple xQTLs in CTSH.</a></li>
+</ul>
+</details></li>
+</ul>
+</details></li>
+<li class="toctree-l1"><a class="reference internal" href="../Supplementary_Tables/index.html">Supplementary Tables</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../Supplementary_Figures/index.html">Supplementary Figures</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../Supplementary_Figures/Supplementary_Figure_S2/Figure_S2.html">Figure S2. Extended performance comparison of ColocBoost against other multi-trait colocalization methods.</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Supplementary_Figures/Supplementary_Figure_S3/Figure_S3.html">Figure S3. Additional metrics to benchmark performance of ColocBoost with other multi-trait colocalization methods.</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Supplementary_Figures/Supplementary_Figure_S4/Figure_S4.html">Figure S4. Calibration of single-effect conditional inclusion probability, omega, and variant probability of association, VPA, in fine-mapping analysis.</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Supplementary_Figures/Supplementary_Figure_S5/Figure_S5.html">Figure S5. Hyperparameter sensitivity and robustness analysis for ColocBoost.</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Supplementary_Figures/Supplementary_Figure_S6/Figure_S6.html">Figure S6. Colocalization performance in split-sample analyses.</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Supplementary_Figures/Supplementary_Figure_S7/Figure_S7.html">Figure S7. Extended ColocBoost xQTL analysis in aging human brain.</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Supplementary_Figures/Supplementary_Figure_S8/Figure_S8.html">Figure S8. Functional enrichment of colocalized variants.</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Supplementary_Figures/Supplementary_Figure_S9/Figure_S9.html">Figure S9. Properties of genes with multiple causal variants.</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Supplementary_Figures/Supplementary_Figure_S10/Figure_S10.html">Figure S10. xQTL-only ColocBoost for eQTLs across 13 brain tissues in GTEx.</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Supplementary_Figures/Supplementary_Figure_S11/Figure_S11.html">Figure S11. Validation of ColocBoost colocalization.</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Supplementary_Figures/Supplementary_Figure_S12/Figure_S12.html">Figure S12. Extended disease heritability analyses of variant-level functional annotations derived from ColocBoost.</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Supplementary_Figures/Supplementary_Figure_S13/Figure_S13.html">Figure S13. Extended evaluations of GWAS-xQTL colocalization from ColocBoost and competing methods.</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Supplementary_Figures/Supplementary_Figure_S14/Figure_S14.html">Figure S14. Additional summary of genome-wide GWAS-xQTL colocalization results.</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Supplementary_Figures/Supplementary_Figure_S15/Figure_S15.html">Figure S15. Example cases of xQTL colocalizations in known AD risk genes.</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Supplementary_Figures/Supplementary_Figure_S16/Figure_S16.html">Figure S16. Additional details of colocalizations in gene CTSH.</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Supplementary_Figures/Supplementary_Figure_S17/Figure_S17.html">Figure S17. Calibration of residual correlation across phenotypes for colocalization analysis.</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Supplementary_Figures/Supplementary_Figure_S18/Figure_S18.html">Figure S18. Impact of LD reference mismatch on summary statistics based inference.</a></li>
+</ul>
+</details></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+
+
+<div class="dropdown dropdown-download-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Download this page">
+    <i class="fas fa-download"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="../_sources/Simulation_Studies/10_Run_OPERA.ipynb" target="_blank"
+   class="btn btn-sm btn-download-source-button dropdown-item"
+   title="Download source file"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file"></i>
+  </span>
+<span class="btn__text-container">.ipynb</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li>
+<button onclick="window.print()"
+  class="btn btn-sm btn-download-pdf-button dropdown-item"
+  title="Print to PDF"
+  data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file-pdf"></i>
+  </span>
+<span class="btn__text-container">.pdf</span>
+</button>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
+  title="Fullscreen mode"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Color mode" data-bs-title="Color mode"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Light"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dark"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="System Settings"></i>
+</button>
+
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>Run OPERA</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#goal">Goal</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#input">Input</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#step-1-choose-non-overlapping-regions-from-1-287-regions-used-in-other-simulations">Step 1: Choose non-overlapping regions from 1,287 regions used in other simulations</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#step-2-based-on-causal-variant-distribution-mix-the-result-by-proportion">Step 2: Based on causal variant distribution, mix the result by proportion</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#step-3-transform-individual-level-simulation-into-sumstat">Step 3: Transform individual level simulation into sumstat</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#example-output">Example output</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#step-4-transform-sumstat-into-esd-format-and-make-the-flist-summary-file">Step 4: Transform sumstat into .esd format and make the .flist summary file</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id1">Example output</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#step-5-use-smr-to-convert-esd-files-to-bsed-files-as-opera-input">Step 5: Use SMR to convert .esd files to .bsed files as OPERA input</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#step-6-exposure-qtl-meta-file-summary">Step 6: Exposure (QTL) meta file summary</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id2">Example output</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#step-7-subset-the-genome-wide-snp-plink-binary-file">Step 7: Subset the genome-wide SNP PLINK binary file</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#step-8-save-genotype-ld-metadata-in-remain-snp-ld-file">Step 8: Save genotype (LD) metadata in remain_snp_LD file</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#step-9-run-opera">Step 9: Run OPERA</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#stage-1-opera-pi-estimation">Stage 1 OPERA (pi estimation)</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#id3">Example output</a></li>
+</ul>
+</li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#stage-2-opera">Stage 2 OPERA</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#id4">Example output</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section class="tex2jax_ignore mathjax_ignore" id="run-opera">
+<h1>Run OPERA<a class="headerlink" href="#run-opera" title="Link to this heading">#</a></h1>
+<section id="goal">
+<h2>Goal<a class="headerlink" href="#goal" title="Link to this heading">#</a></h2>
+<p>After simulating the phenotypes, we will summarize them into summary statistics format, making them compatible with OPERA, and compare with ColocBoost targeted version.</p>
+</section>
+<section id="input">
+<h2>Input<a class="headerlink" href="#input" title="Link to this heading">#</a></h2>
+<p>Simulated individual level data.</p>
+</section>
+<section id="step-1-choose-non-overlapping-regions-from-1-287-regions-used-in-other-simulations">
+<h2>Step 1: Choose non-overlapping regions from 1,287 regions used in other simulations<a class="headerlink" href="#step-1-choose-non-overlapping-regions-from-1-287-regions-used-in-other-simulations" title="Link to this heading">#</a></h2>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-sos notranslate"><div class="highlight"><pre><span></span># Load necessary libraries
+library(tidyverse)
+
+# Read in selected gene table
+select_gene = read_tsv("./Data//selected_gene_tb.tsv")
+
+# Clean and arrange the gene table:
+# - Remove "TADB_" prefix from TADB_index
+# - Convert index to numeric
+# - Sort by index
+select_gene = select_gene %&gt;% 
+  mutate(index = str_replace(TADB_index, "TADB_", "")) %&gt;%
+  mutate(index = as.numeric(index)) %&gt;%
+  arrange(index)
+
+# Initialize vectors to store non-overlapping gene intervals
+chrom_str = c()
+start_str = c()
+end_str = c()
+gene_str = c()
+cnt = 1
+
+# Iterate through genes to select non-overlapping regions
+for (i in 1:nrow(select_gene)) {
+    chrom = select_gene[["#chr"]][i]
+    start = select_gene[["gene_cis_start"]][i]
+    end = select_gene[["gene_cis_end"]][i]
+    gene = select_gene[["gene_id"]][i]
+    
+    if (i == 1) {
+        # Always keep the first gene
+        chrom_str = c(chrom_str, chrom)
+        start_str = c(start_str, start)
+        end_str = c(end_str, end)
+        gene_str = c(gene_str, gene)
+        cnt = cnt + 1
+    } else {
+        if (chrom != chrom_str[cnt - 1]) {
+            # If chromosome changes, keep the gene
+            chrom_str = c(chrom_str, chrom)
+            start_str = c(start_str, start)
+            end_str = c(end_str, end)
+            gene_str = c(gene_str, gene)
+            cnt = cnt + 1
+        } else {
+            if (start &gt; end_str[cnt - 1]) {
+                # If no overlap with previous region on the same chromosome, keep the gene
+                chrom_str = c(chrom_str, chrom)
+                start_str = c(start_str, start)
+                end_str = c(end_str, end)
+                gene_str = c(gene_str, gene)
+                cnt = cnt + 1
+            } 
+        }
+    }
+}
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="step-2-based-on-causal-variant-distribution-mix-the-result-by-proportion">
+<h2>Step 2: Based on causal variant distribution, mix the result by proportion<a class="headerlink" href="#step-2-based-on-causal-variant-distribution-mix-the-result-by-proportion" title="Link to this heading">#</a></h2>
+<p>Save the selected files in another folder.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-sos notranslate"><div class="highlight"><pre><span></span>## Obtained from true colocalization configuration
+
+trait_2 = c(2177, 233, 26)
+trait_2 = trait_2 / sum(trait_2)
+
+trait_5 = c(1831, 258, 41, 9 )
+trait_5 = trait_5 / sum(trait_5)
+
+trait_10 = c(3175, 805, 149, 45, 10)
+trait_10 = trait_10 / sum(trait_10)
+</pre></div>
+</div>
+</div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-sos notranslate"><div class="highlight"><pre><span></span># Mix simulation files based on causal variant number distribution
+
+# ------------------------
+# Part 1: 2 causal variants
+# ------------------------
+
+set.seed(100)  # For reproducibility
+total_indices &lt;- 500
+proportions &lt;- trait_2  # Proportions for 2 causal variant groups
+
+# Calculate number of samples per group
+group_sizes &lt;- floor(total_indices * proportions)
+group_sizes[1] &lt;- group_sizes[1] + (total_indices - sum(group_sizes))  # Correct rounding errors
+
+# Assign samples to groups
+groups &lt;- rep(1:3, times = group_sizes)
+groups &lt;- sample(groups)  # Shuffle group assignments
+
+# Find sample indices for each group
+partitioned_indices &lt;- lapply(1:3, function(i) which(groups == i) - 1)
+
+# Copy files into mixed folders by h2g value
+for (h2g in c(0.02, 0.03, 0.04, 0.05)) {
+    path = paste0("/home/hs3393/cb_simulation/simulation_data/simulation_opera/real_simulation_2opera/h2g_", h2g, "_mix/")
+    dir.create(path, showWarnings = FALSE, recursive = TRUE)
+    
+    # Copy from group 1
+    for (i in partitioned_indices[[1]]) {
+        file_path = paste0("/home/hs3393/cb_simulation/simulation_data/simulation_opera/real_simulation_2opera/causal_1_h2g_", 
+                           h2g, "/real_simulation_2opera/sample_", 
+                           i, "_real_simulation_1_ncausal_2_trait.rds")
+        file.copy(from = file_path, to = path, overwrite = TRUE)
+    }
+    
+    # Copy from group 2
+    for (i in partitioned_indices[[2]]) {
+        file_path = paste0("/home/hs3393/cb_simulation/simulation_data/simulation_opera/real_simulation_2opera/causal_2_h2g_", 
+                           h2g, "/real_simulation_2opera/sample_", 
+                           i, "_real_simulation_2_ncausal_2_trait.rds")
+        file.copy(from = file_path, to = path, overwrite = TRUE)
+    }
+    
+    # Copy from group 3
+    for (i in partitioned_indices[[3]]) {
+        file_path = paste0("/home/hs3393/cb_simulation/simulation_data/simulation_opera/real_simulation_2opera/causal_3_h2g_", 
+                           h2g, "/real_simulation_2opera/sample_", 
+                           i, "_real_simulation_3_ncausal_2_trait.rds")
+        file.copy(from = file_path, to = path, overwrite = TRUE)
+    }
+}
+
+# ------------------------
+# Part 2: 5 causal variants
+# ------------------------
+
+set.seed(100)  # Reset seed
+total_indices &lt;- 500
+proportions &lt;- trait_5  # Proportions for 5 causal variant groups
+
+# Calculate number of samples per group
+group_sizes &lt;- floor(total_indices * proportions)
+group_sizes[1] &lt;- group_sizes[1] + (total_indices - sum(group_sizes))
+
+groups &lt;- rep(1:4, times = group_sizes)
+groups &lt;- sample(groups)
+
+partitioned_indices &lt;- lapply(1:4, function(i) which(groups == i) - 1)
+
+for (h2g in c(0.02, 0.03, 0.04, 0.05)) {
+    path = paste0("/home/hs3393/cb_simulation/simulation_data/simulation_opera/real_simulation_5opera/h2g_", h2g, "_mix/")
+    dir.create(path, showWarnings = FALSE, recursive = TRUE)
+    
+    for (i in partitioned_indices[[1]]) {
+        file_path = paste0("/home/hs3393/cb_simulation/simulation_data/simulation_opera/real_simulation_5opera/causal_1_h2g_", 
+                           h2g, "/real_simulation_5opera/sample_", 
+                           i, "_real_simulation_1_ncausal_5_trait.rds")
+        file.copy(from = file_path, to = path, overwrite = TRUE)
+    }
+    
+    for (i in partitioned_indices[[2]]) {
+        file_path = paste0("/home/hs3393/cb_simulation/simulation_data/simulation_opera/real_simulation_5opera/causal_2_h2g_", 
+                           h2g, "/real_simulation_5opera/sample_", 
+                           i, "_real_simulation_2_ncausal_5_trait.rds")
+        file.copy(from = file_path, to = path, overwrite = TRUE)
+    }
+    
+    for (i in partitioned_indices[[3]]) {
+        file_path = paste0("/home/hs3393/cb_simulation/simulation_data/simulation_opera/real_simulation_5opera/causal_3_h2g_", 
+                           h2g, "/real_simulation_5opera/sample_", 
+                           i, "_real_simulation_3_ncausal_5_trait.rds")
+        file.copy(from = file_path, to = path, overwrite = TRUE)
+    }
+    
+    for (i in partitioned_indices[[4]]) {
+        file_path = paste0("/home/hs3393/cb_simulation/simulation_data/simulation_opera/real_simulation_5opera/causal_4_h2g_", 
+                           h2g, "/real_simulation_5opera/sample_", 
+                           i, "_real_simulation_4_ncausal_5_trait.rds")
+        file.copy(from = file_path, to = path, overwrite = TRUE)
+    }
+}
+
+# -------------------------
+# Part 3: 10 causal variants
+# -------------------------
+
+set.seed(100)
+total_indices &lt;- 500
+proportions &lt;- trait_10  # Proportions for 10 causal variant groups
+
+# Calculate number of samples per group
+group_sizes &lt;- floor(total_indices * proportions)
+group_sizes[1] &lt;- group_sizes[1] + (total_indices - sum(group_sizes))
+
+groups &lt;- rep(1:5, times = group_sizes)
+groups &lt;- sample(groups)
+
+partitioned_indices &lt;- lapply(1:5, function(i) which(groups == i) - 1)
+
+for (h2g in c(0.02, 0.03, 0.04, 0.05)) {
+    path = paste0("/home/hs3393/cb_simulation/simulation_data/simulation_opera/real_simulation_10opera/h2g_", h2g, "_mix/")
+    dir.create(path, showWarnings = FALSE, recursive = TRUE)
+    
+    for (i in partitioned_indices[[1]]) {
+        file_path = paste0("/home/hs3393/cb_simulation/simulation_data/simulation_opera/real_simulation_10opera/causal_1_h2g_", 
+                           h2g, "/real_simulation_10opera/sample_", 
+                           i, "_real_simulation_1_ncausal_10_trait.rds")
+        file.copy(from = file_path, to = path, overwrite = TRUE)
+    }
+    
+    for (i in partitioned_indices[[2]]) {
+        file_path = paste0("/home/hs3393/cb_simulation/simulation_data/simulation_opera/real_simulation_10opera/causal_2_h2g_", 
+                           h2g, "/real_simulation_10opera/sample_", 
+                           i, "_real_simulation_2_ncausal_10_trait.rds")
+        file.copy(from = file_path, to = path, overwrite = TRUE)
+    }
+    
+    for (i in partitioned_indices[[3]]) {
+        file_path = paste0("/home/hs3393/cb_simulation/simulation_data/simulation_opera/real_simulation_10opera/causal_3_h2g_", 
+                           h2g, "/real_simulation_10opera/sample_", 
+                           i, "_real_simulation_3_ncausal_10_trait.rds")
+        file.copy(from = file_path, to = path, overwrite = TRUE)
+    }
+    
+    for (i in partitioned_indices[[4]]) {
+        file_path = paste0("/home/hs3393/cb_simulation/simulation_data/simulation_opera/real_simulation_10opera/causal_4_h2g_", 
+                           h2g, "/real_simulation_10opera/sample_", 
+                           i, "_real_simulation_4_ncausal_10_trait.rds")
+        file.copy(from = file_path, to = path, overwrite = TRUE)
+    }
+    
+    for (i in partitioned_indices[[5]]) {
+        file_path = paste0("/home/hs3393/cb_simulation/simulation_data/simulation_opera/real_simulation_10opera/causal_5_h2g_", 
+                           h2g, "/real_simulation_10opera/sample_", 
+                           i, "_real_simulation_5_ncausal_10_trait.rds")
+        file.copy(from = file_path, to = path, overwrite = TRUE)
+    }
+}
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="step-3-transform-individual-level-simulation-into-sumstat">
+<h2>Step 3: Transform individual level simulation into sumstat<a class="headerlink" href="#step-3-transform-individual-level-simulation-into-sumstat" title="Link to this heading">#</a></h2>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-sos notranslate"><div class="highlight"><pre><span></span># --- Load necessary libraries ---
+library("MASS")
+library("plink2R")
+library("dplyr")
+library("readr")
+library("tidyverse")
+
+# install simulation package
+# devtools::install_github("StatFunGen/simxQTL", build_vignettes = FALSE)
+# BiocManager::install("StatFunGen/pecotmr")
+library("pecotmr")
+
+# --- Load helper functions ---
+source("~/simxQTL/simulate_linreg.R")
+
+# Function to calculate GWAS summary statistics for each SNP
+calculate_sumstat = function(X, Y) {
+    Beta = c()
+    se = c()
+    Freq = c()
+    p = c()
+    
+    for (mm in 1:ncol(X)) {
+        rr &lt;- susieR::univariate_regression(X[, mm], Y)
+        Beta[mm] = rr$betahat
+        se[mm] = rr$sebetahat
+        Freq[mm] = sum(X[, mm]) / (2 * nrow(X))
+        p[mm] = 2 * (1 - pnorm(abs(rr$betahat / rr$sebetahat)))
+    }
+    
+    # Assemble summary statistics table
+    tb = tibble(
+        SNP = colnames(X),
+        Beta = Beta,
+        se = se,
+        Freq = Freq,
+        p = p
+    ) %&gt;%
+    separate(SNP, into = c("Chr", "Bp", "A2", "A1"), sep = "[:_]", remove = FALSE) %&gt;%
+    select(Chr, SNP, Bp, A1, A2, Freq, Beta, se, p) %&gt;%
+    mutate(
+        Chr = str_replace(Chr, "chr", ""),
+        Chr = as.numeric(Chr),
+        Bp = as.numeric(Bp)
+    )
+    
+    return(tb)
+}
+
+# ------------------------------
+# Main script to process samples
+# ------------------------------
+
+cnt = 1
+ntrait = TRAIT  # Number of traits (user-defined)
+h2g = H2G       # Heritability value (user-defined)
+
+# Define input path
+path = paste0("/home/hs3393/cb_simulation/simulation_data/simulation_opera/real_simulation_", ntrait, "opera/h2g_", h2g, "_mix")
+files = list.files(path, full.names = TRUE, pattern = ".rds")
+
+# Initialize data list
+data &lt;- rep(list(NULL), length(files))
+
+# Loop over all input files
+for (file in files) {
+    rds = readRDS(file)
+    X = rds$X
+    Y = rds$Y
+    trait = list()
+    
+    # Process first trait (apply special formatting)
+    trait[[1]] = calculate_sumstat(X, Y[, 1, drop = TRUE]) %&gt;%
+                 rename(freq = Freq, b = Beta) %&gt;%
+                 mutate(N = 1160) %&gt;%
+                 select(SNP, A1, A2, freq, b, se, p, N)
+    
+    # Process remaining traits
+    for (i in 2:ncol(Y)) {
+        trait[[i]] = calculate_sumstat(X, Y[, i, drop = TRUE])
+    }
+    
+    # Extract sample index from filename
+    index = str_extract(file, "(?&lt;=sample_)\\d+")
+    
+    # Prepare output data structure
+    data = list()
+    data[["trait"]] = trait
+    data$index = index
+    data$gwas_var_num = length(rds$variant[[1]])
+    
+    # Create output directory if it does not exist
+    dir.create(
+        paste0("/home/hs3393/cb_simulation/simulation_data/simulation_opera/real_simulation_", ntrait, "opera/mix_sumstat/h2g_", h2g, "/real_simulation_", ntrait, "opera"),
+        showWarnings = FALSE,
+        recursive = TRUE
+    )
+    
+    # Save processed summary statistics
+    saveRDS(
+        data,
+        paste0("/home/hs3393/cb_simulation/simulation_data/simulation_opera/real_simulation_", ntrait, "opera/mix_sumstat/h2g_", h2g, "/real_simulation_", ntrait, "opera/index_", index, ".rds")
+    )
+    
+    cnt = cnt + 1
+}
+</pre></div>
+</div>
+</div>
+</div>
+<section id="example-output">
+<h3>Example output<a class="headerlink" href="#example-output" title="Link to this heading">#</a></h3>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-sos notranslate"><div class="highlight"><pre><span></span>result = readRDS("../simulation_data/simulation_opera/real_simulation_2opera/mix_sumstat/h2g_0.02/real_simulation_2opera/index_240.rds")
+str(result)
+head(result$trait[[1]])
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>List of 3
+ $ trait       :List of 2
+  ..$ :Classes ‘tbl_df’, ‘tbl’ and 'data.frame':	6791 obs. of  8 variables:
+  .. ..$ SNP : chr [1:6791] "chr12:108093914_C_T" "chr12:108093950_A_G" "chr12:108094333_C_G" "chr12:108094913_A_G" ...
+  .. ..$ A1  : chr [1:6791] "T" "G" "G" "G" ...
+  .. ..$ A2  : chr [1:6791] "C" "A" "C" "A" ...
+  .. ..$ freq: num [1:6791] 0.0924 0.3747 0.3504 0.0928 0.2207 ...
+  .. ..$ b   : num [1:6791] -0.4608 0.1953 -0.0277 -0.4819 -0.443 ...
+  .. ..$ se  : num [1:6791] 0.314 0.181 0.191 0.314 0.212 ...
+  .. ..$ p   : num [1:6791] 0.1425 0.2811 0.885 0.1244 0.0369 ...
+  .. ..$ N   : num [1:6791] 1160 1160 1160 1160 1160 1160 1160 1160 1160 1160 ...
+  ..$ :Classes ‘tbl_df’, ‘tbl’ and 'data.frame':	6791 obs. of  9 variables:
+  .. ..$ Chr : num [1:6791] 12 12 12 12 12 12 12 12 12 12 ...
+  .. ..$ SNP : chr [1:6791] "chr12:108093914_C_T" "chr12:108093950_A_G" "chr12:108094333_C_G" "chr12:108094913_A_G" ...
+  .. ..$ Bp  : num [1:6791] 1.08e+08 1.08e+08 1.08e+08 1.08e+08 1.08e+08 ...
+  .. ..$ A1  : chr [1:6791] "T" "G" "G" "G" ...
+  .. ..$ A2  : chr [1:6791] "C" "A" "C" "A" ...
+  .. ..$ Freq: num [1:6791] 0.0924 0.3747 0.3504 0.0928 0.2207 ...
+  .. ..$ Beta: num [1:6791] -0.1844 -0.1309 0.128 -0.1795 -0.0441 ...
+  .. ..$ se  : num [1:6791] 0.203 0.117 0.123 0.203 0.137 ...
+  .. ..$ p   : num [1:6791] 0.364 0.263 0.299 0.376 0.748 ...
+ $ index       : chr "240"
+ $ gwas_var_num: int 1
+</pre></div>
+</div>
+<div class="output text_html"><table class="dataframe">
+<caption>A tibble: 6 × 8</caption>
+<thead>
+	<tr><th></th><th scope=col>SNP</th><th scope=col>A1</th><th scope=col>A2</th><th scope=col>freq</th><th scope=col>b</th><th scope=col>se</th><th scope=col>p</th><th scope=col>N</th></tr>
+	<tr><th></th><th scope=col>&lt;chr&gt;</th><th scope=col>&lt;chr&gt;</th><th scope=col>&lt;chr&gt;</th><th scope=col>&lt;dbl&gt;</th><th scope=col>&lt;dbl&gt;</th><th scope=col>&lt;dbl&gt;</th><th scope=col>&lt;dbl&gt;</th><th scope=col>&lt;dbl&gt;</th></tr>
+</thead>
+<tbody>
+	<tr><th scope=row>1</th><td>chr12:108093914_C_T</td><td>T</td><td>C</td><td>0.09236774</td><td>-0.46078434</td><td>0.3141903</td><td>0.14249112</td><td>1160</td></tr>
+	<tr><th scope=row>2</th><td>chr12:108093950_A_G</td><td>G</td><td>A</td><td>0.37467476</td><td> 0.19533530</td><td>0.1812171</td><td>0.28107492</td><td>1160</td></tr>
+	<tr><th scope=row>3</th><td>chr12:108094333_C_G</td><td>G</td><td>C</td><td>0.35039029</td><td>-0.02765113</td><td>0.1911775</td><td>0.88499837</td><td>1160</td></tr>
+	<tr><th scope=row>4</th><td>chr12:108094913_A_G</td><td>G</td><td>A</td><td>0.09280139</td><td>-0.48190914</td><td>0.3136359</td><td>0.12440993</td><td>1160</td></tr>
+	<tr><th scope=row>5</th><td>chr12:108095069_C_T</td><td>T</td><td>C</td><td>0.22072853</td><td>-0.44301635</td><td>0.2122775</td><td>0.03689105</td><td>1160</td></tr>
+	<tr><th scope=row>6</th><td>chr12:108095158_C_T</td><td>T</td><td>C</td><td>0.25628794</td><td> 0.19442679</td><td>0.2086272</td><td>0.35137065</td><td>1160</td></tr>
+</tbody>
+</table>
+</div></div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-sos notranslate"><div class="highlight"><pre><span></span>base_sh="base_script"
+# Create the base_script file and write the bash code into it
+cat &lt;&lt; 'EOF' &gt; ${base_sh}
+#!/bin/bash -l
+# NOTE the -l flag!
+#
+#SBATCH -t 78:00:00
+#SBATCH --mem=30000
+#SBATCH -J extract
+#SBATCH -o /home/hs3393/cloud_colocalization/submission_script/sumstat_generate/log/extract.%j.out
+#SBATCH -e /home/hs3393/cloud_colocalization/submission_script/sumstat_generate/log/extract.%j.err
+
+source ~/mamba_activate.sh
+module load Singularity
+
+Rscript /home/hs3393/cb_simulation/simulation_data/simulation_opera/opera_code/sumstat_generate/trait_TRAIT_h2g_H2G.R
+EOF
+
+base_R="base_R"
+
+for trait in 2 5 10; do
+    for h2g in 0.02 0.03 0.04 0.05; do
+        output_R="trait_${trait}_h2g_${h2g}.R"
+        output_sh="trait_${trait}_h2g_${h2g}.sh"
+        cat ${base_R}| sed "s|TRAIT|${trait}|g" | sed "s|H2G|${h2g}|g"   &gt; ${output_R}
+        cat ${base_sh}| sed "s|TRAIT|${trait}|g" | sed "s|H2G|${h2g}|g"  &gt; ${output_sh}
+        sbatch ${output_sh}
+    done
+done
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+</section>
+<section id="step-4-transform-sumstat-into-esd-format-and-make-the-flist-summary-file">
+<h2>Step 4: Transform sumstat into .esd format and make the .flist summary file<a class="headerlink" href="#step-4-transform-sumstat-into-esd-format-and-make-the-flist-summary-file" title="Link to this heading">#</a></h2>
+<p>Also, GWAS trait is saved into .ma format.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-sos notranslate"><div class="highlight"><pre><span></span># Prepare input files for OPERA simulations (mixed sumstats)
+
+# Load libraries
+library(tidyverse)
+
+# ----------------------
+# Initialize parameters
+# ----------------------
+cnt = 1
+ntrait = TRAIT  # Number of traits (user-defined)
+h2g = H2G       # Heritability (user-defined)
+
+# Define paths
+cwd = paste0("/home/hs3393/cb_simulation/simulation_data/simulation_opera/real_simulation_", 
+             ntrait, "opera/mix_sumstat/h2g_", h2g, "/real_simulation_", ntrait, "opera/")
+
+# Create output directory
+dir.create(paste0("/home/hs3393/cb_simulation/simulation_data/simulation_opera/real_simulation_", 
+                  ntrait, "opera/opera_input_mix/", "h2g_", h2g, "/real_simulation_", ntrait, "opera/"), 
+           showWarnings = FALSE, recursive = TRUE)
+
+output_path = paste0("/home/hs3393/cb_simulation/simulation_data/simulation_opera/real_simulation_", 
+                     ntrait, "opera/opera_input_mix/", "h2g_", h2g, "/real_simulation_", ntrait, "opera/")
+
+# ----------------------
+# Initialize storage
+# ----------------------
+gwas = list()
+path = vector("list", ntrait)
+chr = c()
+distance = c()
+probe_id = c()
+
+# ----------------------
+# Process each mixed sumstat file
+# ----------------------
+cnt = 1
+for (file in list.files(cwd, pattern = ".rds")) {
+    file_path = paste0(cwd, file)
+    rds = readRDS(file_path)
+    
+    # Extract TAD (region) index from file name
+    tad_index = as.numeric(sub(".*index_([0-9]+).*", "\\1", file_path))
+    
+    # Save GWAS for the first trait
+    gwas[[cnt]] = rds$trait[[1]]
+    
+    # Record metadata (chromosome and region midpoint)
+    distance[cnt] = floor((max(as.numeric(rds$trait[[2]]$Bp)) + min(as.numeric(rds$trait[[2]]$Bp))) / 2)
+    chr[cnt] = unique(rds$trait[[2]]$Chr)
+    probe_id[cnt] = paste0("Region_", tad_index)
+    
+    # Save other traits as separate ESD files
+    for (i in 2:ntrait) {
+        path[[i-1]][cnt] = paste0(output_path, "/region_", tad_index, "_trait_", i, ".esd")
+        rds$trait[[i]] %&gt;% write_tsv(path[[i-1]][cnt])
+    }
+    
+    cnt = cnt + 1
+}
+
+# ----------------------
+# Write .flist files for traits 2 to ntrait
+# ----------------------
+for (i in 2:ntrait) {
+    tibble(
+        Chr = chr, 
+        ProbeID = paste0(probe_id, "_", i), 
+        GeneticDistance = 0,   # Set genetic distance to 0 (not used here)
+        ProbeBp = distance, 
+        Gene = paste0(probe_id, "_", i),  
+        Orientation = NA, 
+        PathOfEsd = path[[i-1]]
+    ) %&gt;%  
+    write_tsv(paste0(output_path, "/trait_", i, ".flist"))
+}
+
+# ----------------------
+# Write .ma file for trait 1 and SNP list
+# ----------------------
+
+# Combine and save all trait 1 GWAS summary stats
+bind_rows(gwas) %&gt;% 
+    write_tsv(paste0(output_path, "/trait_1.ma"))
+
+# Save list of SNPs (for reference)
+bind_rows(gwas) %&gt;% 
+    select(SNP) %&gt;% 
+    write_tsv(paste0(output_path, "/remain_snp.tsv"), col_names = FALSE)
+</pre></div>
+</div>
+</div>
+</div>
+<section id="id1">
+<h3>Example output<a class="headerlink" href="#id1" title="Link to this heading">#</a></h3>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-sos notranslate"><div class="highlight"><pre><span></span>library(tidyverse)
+result = read_delim("../simulation_data/simulation_opera/real_simulation_2opera/opera_input_mix/h2g_0.02/real_simulation_2opera/region_274_trait_2.esd")
+head(result)
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stderr highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span><span class=" -Color -Color-Bold">Rows: </span><span class=" -Color -Color-Blue">5504</span> <span class=" -Color -Color-Bold">Columns: </span><span class=" -Color -Color-Blue">9</span>
+<span class=" -Color -Color-Cyan">──</span> <span class=" -Color -Color-Bold">Column specification</span> <span class=" -Color -Color-Cyan">────────────────────────────────────────────────────────</span>
+<span class=" -Color -Color-Bold">Delimiter:</span> "\t"
+<span class=" -Color -Color-Red">chr</span> (3): SNP, A1, A2
+<span class=" -Color -Color-Green">dbl</span> (6): Chr, Bp, Freq, Beta, se, p
+
+<span class=" -Color -Color-Cyan">ℹ</span> Use `spec()` to retrieve the full column specification for this data.
+<span class=" -Color -Color-Cyan">ℹ</span> Specify the column types or set `show_col_types = FALSE` to quiet this message.
+</pre></div>
+</div>
+</div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-sos notranslate"><div class="highlight"><pre><span></span>library(tidyverse)
+result = read_delim("../simulation_data/simulation_opera/real_simulation_2opera/opera_input_mix/h2g_0.02/real_simulation_2opera/trait_2.flist")
+head(result)
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stderr highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span><span class=" -Color -Color-Bold">Rows: </span><span class=" -Color -Color-Blue">495</span> <span class=" -Color -Color-Bold">Columns: </span><span class=" -Color -Color-Blue">7</span>
+<span class=" -Color -Color-Cyan">──</span> <span class=" -Color -Color-Bold">Column specification</span> <span class=" -Color -Color-Cyan">────────────────────────────────────────────────────────</span>
+<span class=" -Color -Color-Bold">Delimiter:</span> "\t"
+<span class=" -Color -Color-Red">chr</span> (3): ProbeID, Gene, PathOfEsd
+<span class=" -Color -Color-Green">dbl</span> (3): Chr, GeneticDistance, ProbeBp
+<span class=" -Color -Color-Yellow">lgl</span> (1): Orientation
+
+<span class=" -Color -Color-Cyan">ℹ</span> Use `spec()` to retrieve the full column specification for this data.
+<span class=" -Color -Color-Cyan">ℹ</span> Specify the column types or set `show_col_types = FALSE` to quiet this message.
+</pre></div>
+</div>
+<div class="output text_html"><table class="dataframe">
+<caption>A tibble: 6 × 7</caption>
+<thead>
+	<tr><th scope=col>Chr</th><th scope=col>ProbeID</th><th scope=col>GeneticDistance</th><th scope=col>ProbeBp</th><th scope=col>Gene</th><th scope=col>Orientation</th><th scope=col>PathOfEsd</th></tr>
+	<tr><th scope=col>&lt;dbl&gt;</th><th scope=col>&lt;chr&gt;</th><th scope=col>&lt;dbl&gt;</th><th scope=col>&lt;dbl&gt;</th><th scope=col>&lt;chr&gt;</th><th scope=col>&lt;lgl&gt;</th><th scope=col>&lt;chr&gt;</th></tr>
+</thead>
+<tbody>
+	<tr><td> 8</td><td>Region_0_2  </td><td>0</td><td> 17497391</td><td>Region_0_2  </td><td>NA</td><td>/home/hs3393/cb_simulation/simulation_data/simulation_opera/real_simulation_2opera/opera_input_mix/h2g_0.02/real_simulation_2opera//region_0_trait_2.esd  </td></tr>
+	<tr><td> 7</td><td>Region_1_2  </td><td>0</td><td>107320728</td><td>Region_1_2  </td><td>NA</td><td>/home/hs3393/cb_simulation/simulation_data/simulation_opera/real_simulation_2opera/opera_input_mix/h2g_0.02/real_simulation_2opera//region_1_trait_2.esd  </td></tr>
+	<tr><td> 5</td><td>Region_10_2 </td><td>0</td><td>113896770</td><td>Region_10_2 </td><td>NA</td><td>/home/hs3393/cb_simulation/simulation_data/simulation_opera/real_simulation_2opera/opera_input_mix/h2g_0.02/real_simulation_2opera//region_10_trait_2.esd </td></tr>
+	<tr><td>20</td><td>Region_100_2</td><td>0</td><td> 61926166</td><td>Region_100_2</td><td>NA</td><td>/home/hs3393/cb_simulation/simulation_data/simulation_opera/real_simulation_2opera/opera_input_mix/h2g_0.02/real_simulation_2opera//region_100_trait_2.esd</td></tr>
+	<tr><td>20</td><td>Region_101_2</td><td>0</td><td> 35475951</td><td>Region_101_2</td><td>NA</td><td>/home/hs3393/cb_simulation/simulation_data/simulation_opera/real_simulation_2opera/opera_input_mix/h2g_0.02/real_simulation_2opera//region_101_trait_2.esd</td></tr>
+	<tr><td> 1</td><td>Region_102_2</td><td>0</td><td>147899365</td><td>Region_102_2</td><td>NA</td><td>/home/hs3393/cb_simulation/simulation_data/simulation_opera/real_simulation_2opera/opera_input_mix/h2g_0.02/real_simulation_2opera//region_102_trait_2.esd</td></tr>
+</tbody>
+</table>
+</div></div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-sos notranslate"><div class="highlight"><pre><span></span>base_sh="base_script"
+# Create the base_script file and write the bash code into it
+cat &lt;&lt; 'EOF' &gt; ${base_sh}
+#!/bin/bash -l
+# NOTE the -l flag!
+#
+#SBATCH -t 78:00:00
+#SBATCH --mem=50000
+#SBATCH -J extract
+#SBATCH -o /home/hs3393/cloud_colocalization/submission_script/opera_sumstat_extract/log/config.%j.out
+#SBATCH -e /home/hs3393/cloud_colocalization/submission_script/opera_sumstat_extract/log/config.%j.err
+
+source ~/mamba_activate.sh
+module load Singularity
+
+Rscript /home/hs3393/cb_simulation/simulation_data/simulation_opera/opera_code/opera_sumstat_extract/trait_TRAIT_h2g_H2G.R
+EOF
+
+base_R="base_R"
+
+for trait in 2 5 10; do
+    for h2g in 0.02 0.03 0.04 0.05; do
+        output_R="trait_${trait}_h2g_${h2g}.R"
+        output_sh="trait_${trait}_h2g_${h2g}.sh"
+        cat ${base_R}| sed "s|TRAIT|${trait}|g" | sed "s|H2G|${h2g}|g"   &gt; ${output_R}
+        cat ${base_sh}| sed "s|TRAIT|${trait}|g" | sed "s|H2G|${h2g}|g"  &gt; ${output_sh}
+        sbatch ${output_sh}
+    done
+done
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+</section>
+<section id="step-5-use-smr-to-convert-esd-files-to-bsed-files-as-opera-input">
+<h2>Step 5: Use SMR to convert .esd files to .bsed files as OPERA input<a class="headerlink" href="#step-5-use-smr-to-convert-esd-files-to-bsed-files-as-opera-input" title="Link to this heading">#</a></h2>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-sos notranslate"><div class="highlight"><pre><span></span>job_name="besd"
+WD="/home/hs3393/cb_simulation/simulation_data/simulation_opera/opera_code/make_besd"
+
+
+mkdir -p ${WD}/code
+mkdir -p ${WD}/log
+
+traits=("2" "5" "10")
+h2gs=("0.02" "0.03" "0.04" "0.05")
+
+cd ${WD}/code
+
+cat &lt;&lt; 'EOF' &gt; base_script
+#!/bin/bash -l
+# NOTE the -l flag!
+#
+#SBATCH -t 10:00:00
+#SBATCH --mem=30000
+#SBATCH -J JOBNAME
+#SBATCH -o PWD/log/JOBNAME."%j".out
+#SBATCH -e PWD/log/JOBNAME."%j".err
+
+
+source ~/mamba_activate.sh
+module load Singularity
+
+cd /home/hs3393/cb_simulation/simulation_data/simulation_opera/real_simulation_TRAITopera/opera_input_mix/h2g_H2G/real_simulation_TRAITopera
+
+for trait_num in {2..10}; do
+    ~/smr_heidi/SMR/smr-1.3.1-linux-x86_64/smr-1.3.1 \
+    --eqtl-flist ./trait_${trait_num}.flist \
+    --make-besd \
+    --cis-wind 3000 \ # extended since our cis region can be larger than 2Mb
+    --make-besd-dense \ # keep all SNP info
+    --out ./trait_${trait_num}
+done
+
+EOF
+            
+base_script="base_script"
+for trait in "${traits[@]}"; do
+      for h2g in "${h2gs[@]}"; do  
+            output_script="script_trait_${trait}_h2g_${h2g}.sh"
+            cat ${base_script} | sed "s|TRAIT|${trait}|g" |  sed "s|H2G|${h2g}|g" | sed "s|PWD|${WD}|g" | sed "s|JOBNAME|${job_name}|g"  &gt; ${output_script}
+            sb ${output_script}
+            # cat script_variant_${variant}.sh
+    done
+done
+
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="step-6-exposure-qtl-meta-file-summary">
+<h2>Step 6: Exposure (QTL) meta file summary<a class="headerlink" href="#step-6-exposure-qtl-meta-file-summary" title="Link to this heading">#</a></h2>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-sos notranslate"><div class="highlight"><pre><span></span># Create a two-line table with strings
+library(tidyverse)
+for(TRAIT in c(2,5,10)){
+        for(H2G in c(0.02, 0.03, 0.04, 0.05)){
+        path = c()
+        ntrait = TRAIT
+        h2g = H2G
+        cnt = 1
+        output_path = paste0("/home/hs3393/cb_simulation/simulation_data/simulation_opera/real_simulation_", ntrait, "opera/opera_input_mix/h2g_", h2g, "/real_simulation_", ntrait, "opera/")
+        for(i in c(2:ntrait)){
+            path[cnt] = paste0(output_path, "trait_", i)
+            cnt = cnt + 1
+        }
+        data &lt;- data.frame(Path = path)
+
+        # Print the data
+        print(data)
+
+        # Save the data to a CSV file
+        write_csv(data, paste0(output_path, "/qtl_list"), col_names = FALSE)
+        }
+}
+</pre></div>
+</div>
+</div>
+</div>
+<section id="id2">
+<h3>Example output<a class="headerlink" href="#id2" title="Link to this heading">#</a></h3>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-sos notranslate"><div class="highlight"><pre><span></span>cat /home/hs3393/cb_simulation/simulation_data/simulation_opera/real_simulation_5opera/opera_input_mix/h2g_0.02/real_simulation_5opera/qtl_list
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>/home/hs3393/cb_simulation/simulation_data/simulation_opera/real_simulation_5opera/opera_input_mix/h2g_0.02/real_simulation_5opera/trait_2
+/home/hs3393/cb_simulation/simulation_data/simulation_opera/real_simulation_5opera/opera_input_mix/h2g_0.02/real_simulation_5opera/trait_3
+/home/hs3393/cb_simulation/simulation_data/simulation_opera/real_simulation_5opera/opera_input_mix/h2g_0.02/real_simulation_5opera/trait_4
+/home/hs3393/cb_simulation/simulation_data/simulation_opera/real_simulation_5opera/opera_input_mix/h2g_0.02/real_simulation_5opera/trait_5
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+</section>
+<section id="step-7-subset-the-genome-wide-snp-plink-binary-file">
+<h2>Step 7: Subset the genome-wide SNP PLINK binary file<a class="headerlink" href="#step-7-subset-the-genome-wide-snp-plink-binary-file" title="Link to this heading">#</a></h2>
+<p>Only include the variants in our selected non-overlapping regions for stage 1 prior estimation.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-sos notranslate"><div class="highlight"><pre><span></span>#!/bin/bash -l
+# NOTE the -l flag!
+#
+#SBATCH -t 36:00:00
+#SBATCH --mem=60000
+#SBATCH -J LDextract
+#SBATCH -o LDextract.%j.out
+#SBATCH -e LDextract.%j.err
+
+source ~/mamba_activate.sh
+module load Singularity
+cd /home/hs3393/cb_simulation/simulation_data/simulation_opera/real_simulation_TRAITopera/opera_input_mix/h2g_H2G/real_simulation_TRAITopera
+
+plink2 --bfile /mnt/vast/hpc/csg/molecular_phenotype_calling/genotype_arch/ROSMAP_NIA_WGS.leftnorm.filtered --extract remain_snp.tsv --make-bed --out remain_snp_LD
+
+base_sh="base_sh"
+for trait in 2 5 10; do
+        for h2g in 0.02 0.03 0.04 0.05; do
+            output_sh="trait_${trait}_h2g_${h2g}.sh"
+            cat ${base_sh}| sed "s|TRAIT|${trait}|g"  | sed "s|H2G|${h2g}|g"  &gt; ${output_sh}
+            sbatch ${output_sh}
+    done
+done
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="step-8-save-genotype-ld-metadata-in-remain-snp-ld-file">
+<h2>Step 8: Save genotype (LD) metadata in remain_snp_LD file<a class="headerlink" href="#step-8-save-genotype-ld-metadata-in-remain-snp-ld-file" title="Link to this heading">#</a></h2>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-sos notranslate"><div class="highlight"><pre><span></span># LD
+# Create a two-line table with strings
+library(tidyverse)
+for(ntrait in c(2,5,10)){
+        for(h2g in c(0.02, 0.03, 0.04, 0.05)){
+
+            cnt = 1
+            output_path = paste0("/home/hs3393/cb_simulation/simulation_data/simulation_opera/real_simulation_", ntrait, "opera/opera_input_mix/h2g_", h2g, "/real_simulation_", ntrait, "opera/")
+            data &lt;- paste0(output_path, "/remain_snp_LD")
+
+            # Print the data
+            print(data)
+
+            # Save the data to a CSV file
+            write_lines(data, paste0(output_path, "/genotype_data"))
+    }
+}
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>[1] "/home/hs3393/cb_simulation/simulation_data/simulation_opera/real_simulation_2opera/opera_input_mix/h2g_0.02/real_simulation_2opera//remain_snp_LD"
+[1] "/home/hs3393/cb_simulation/simulation_data/simulation_opera/real_simulation_2opera/opera_input_mix/h2g_0.03/real_simulation_2opera//remain_snp_LD"
+[1] "/home/hs3393/cb_simulation/simulation_data/simulation_opera/real_simulation_2opera/opera_input_mix/h2g_0.04/real_simulation_2opera//remain_snp_LD"
+[1] "/home/hs3393/cb_simulation/simulation_data/simulation_opera/real_simulation_2opera/opera_input_mix/h2g_0.05/real_simulation_2opera//remain_snp_LD"
+[1] "/home/hs3393/cb_simulation/simulation_data/simulation_opera/real_simulation_5opera/opera_input_mix/h2g_0.02/real_simulation_5opera//remain_snp_LD"
+[1] "/home/hs3393/cb_simulation/simulation_data/simulation_opera/real_simulation_5opera/opera_input_mix/h2g_0.03/real_simulation_5opera//remain_snp_LD"
+[1] "/home/hs3393/cb_simulation/simulation_data/simulation_opera/real_simulation_5opera/opera_input_mix/h2g_0.04/real_simulation_5opera//remain_snp_LD"
+[1] "/home/hs3393/cb_simulation/simulation_data/simulation_opera/real_simulation_5opera/opera_input_mix/h2g_0.05/real_simulation_5opera//remain_snp_LD"
+[1] "/home/hs3393/cb_simulation/simulation_data/simulation_opera/real_simulation_10opera/opera_input_mix/h2g_0.02/real_simulation_10opera//remain_snp_LD"
+[1] "/home/hs3393/cb_simulation/simulation_data/simulation_opera/real_simulation_10opera/opera_input_mix/h2g_0.03/real_simulation_10opera//remain_snp_LD"
+[1] "/home/hs3393/cb_simulation/simulation_data/simulation_opera/real_simulation_10opera/opera_input_mix/h2g_0.04/real_simulation_10opera//remain_snp_LD"
+[1] "/home/hs3393/cb_simulation/simulation_data/simulation_opera/real_simulation_10opera/opera_input_mix/h2g_0.05/real_simulation_10opera//remain_snp_LD"
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="step-9-run-opera">
+<h2>Step 9: Run OPERA<a class="headerlink" href="#step-9-run-opera" title="Link to this heading">#</a></h2>
+<section id="stage-1-opera-pi-estimation">
+<h3>Stage 1 OPERA (pi estimation)<a class="headerlink" href="#stage-1-opera-pi-estimation" title="Link to this heading">#</a></h3>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-sos notranslate"><div class="highlight"><pre><span></span>#!/bin/bash -l
+# NOTE the -l flag!
+#
+#SBATCH -t 36:00:00
+#SBATCH --mem=60000
+#SBATCH -J opera1
+#SBATCH -o opera1.%j.out
+#SBATCH -e opera1.%j.err
+
+source /home/hs3393/mamba_activate.sh
+module load Singularity
+
+cd /home/hs3393/cb_simulation/simulation_data/simulation_opera/real_simulation_TRAITopera/opera_input_mix/h2g_H2G/real_simulation_TRAITopera
+/home/hs3393/opera_Linux/opera_Linux --besd-flist qtl_list --gwas-summary ./trait_1.ma \
+--mbfile ./genotype_data --pi-wind 150 \ # extended since our cis region can be larger than 2Mb
+--estimate-pi --out pi_estimation
+</pre></div>
+</div>
+</div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-sos notranslate"><div class="highlight"><pre><span></span>base_sh="base_sh"
+for trait in 2 5 10; do
+        for h2g in 0.02 0.03 0.04 0.05; do
+            output_sh="trait_${trait}_h2g_${h2g}.sh"
+            cat ${base_sh}| sed "s|TRAIT|${trait}|g"  | sed "s|H2G|${h2g}|g"  &gt; ${output_sh}
+            sbatch ${output_sh}
+    done
+done
+</pre></div>
+</div>
+</div>
+</div>
+<section id="id3">
+<h4>Example output<a class="headerlink" href="#id3" title="Link to this heading">#</a></h4>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-sos notranslate"><div class="highlight"><pre><span></span>cat ../simulation_data/simulation_opera/real_simulation_5opera/opera_input_mix/h2g_0.05/real_simulation_5opera/pi_estimation.pi
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Posteriors	Pi1(0:0:0:0)	Pi2(0:0:0:1)	Pi3(0:0:1:0)	Pi4(0:0:1:1)	Pi5(0:1:0:0)	Pi6(0:1:0:1)	Pi7(0:1:1:0)	Pi8(0:1:1:1)	Pi9(1:0:0:0)	Pi10(1:0:0:1)	Pi11(1:0:1:0)	Pi12(1:0:1:1)	Pi13(1:1:0:0)	Pi14(1:1:0:1)	Pi15(1:1:1:0)	Pi16(1:1:1:1)
+Mean	0.275201	0.00228085	0.00233336	0.00224573	0.00231277	0.00220141	0.00223646	0.00227284	0.00246007	0.00209981	0.00291004	0.00263845	0.00362954	0.00242097	0.00327664	0.68948
+SD	0.0643589	0.00712061	0.00685669	0.00697502	0.00686388	0.00684095	0.00673787	0.00699348	0.00695986	0.00649404	0.00799288	0.00752632	0.00940491	0.00681977	0.00880387	0.0667714
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+</section>
+<section id="stage-2-opera">
+<h3>Stage 2 OPERA<a class="headerlink" href="#stage-2-opera" title="Link to this heading">#</a></h3>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-sos notranslate"><div class="highlight"><pre><span></span>#!/bin/bash -l
+# NOTE the -l flag!
+#
+#SBATCH -t 36:00:00
+#SBATCH --mem=80000
+#SBATCH -J opera2
+#SBATCH -o opera2.%j.out
+#SBATCH -e opera2.%j.err
+
+source /home/hs3393/mamba_activate.sh
+module load Singularity
+
+cd /home/hs3393/cb_simulation/simulation_data/simulation_opera/real_simulation_TRAITopera/opera_input_mix/h2g_H2G/real_simulation_TRAITopera
+
+/home/hs3393/opera_Linux/opera_Linux --besd-flist qtl_list --gwas-summary ./trait_1.ma \
+    --bfile ./remain_snp_LD \
+    --prior-pi-file ./pi_estimation.pi \ 
+    --prior-var-file ./pi_estimation.var \
+    --out ./opera_res --outcome-wind 1500 # extended since our cis region can be larger than 2Mb
+
+</pre></div>
+</div>
+</div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-sos notranslate"><div class="highlight"><pre><span></span>base_sh="base_sh"
+for trait in 2 5 10; do
+        for h2g in 0.02 0.03 0.04 0.05; do
+            output_sh="trait_${trait}_h2g_${h2g}.sh"
+            cat ${base_sh}| sed "s|TRAIT|${trait}|g"  | sed "s|H2G|${h2g}|g"  &gt; ${output_sh}
+            sbatch ${output_sh}
+    done
+done
+</pre></div>
+</div>
+</div>
+</div>
+<section id="id4">
+<h4>Example output<a class="headerlink" href="#id4" title="Link to this heading">#</a></h4>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-sos notranslate"><div class="highlight"><pre><span></span>head ../simulation_data/simulation_opera/real_simulation_5opera/opera_input_mix/h2g_0.05/real_simulation_5opera/opera_res_4_expos_assoc.ppa
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Chr	Expo1_ID	Expo1_bp	Expo2_ID	Expo2_bp	Expo3_ID	Expo3_bp	Expo4_ID	Expo4_bp	PPA(1,2,3,4)	p_HEIDI(1,2,3,4)
+10	Region_241_2	37025329	Region_241_3	37025329	Region_241_4	37025329	Region_241_5	37025329	0.999967	5.250539e-01
+11	Region_107_2	11927391	Region_107_3	11927391	Region_107_4	11927391	Region_107_5	11927391	0.999991	8.772566e-01
+11	Region_108_2	18057498	Region_108_3	18057498	Region_108_4	18057498	Region_108_5	18057498	1	6.443910e-01
+13	Region_43_2	54814185	Region_43_3	54814185	Region_43_4	54814185	Region_43_5	54814185	0.999916	5.845443e-01
+13	Region_449_2	30572631	Region_449_3	30572631	Region_449_4	30572631	Region_449_5	30572631	0.999933	3.243127e-01
+18	Region_41_2	61335205	Region_41_3	61335205	Region_41_4	61335205	Region_41_5	61335205	0.999989	8.673183e-01
+1	Region_124_2	84179558	Region_124_3	84179558	Region_124_4	84179558	Region_124_5	84179558	0.999975	4.870884e-01
+2	Region_73_2	59140327	Region_73_3	59140327	Region_73_4	59140327	Region_73_5	59140327	0.999987	9.353629e-01
+3	Region_246_2	108165863	Region_246_3	108165863	Region_246_4	108165863	Region_246_5	108165863	0.999999	3.673531e-01
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+</section>
+</section>
+</section>
+
+    <script type="text/x-thebe-config">
+    {
+        requestKernel: true,
+        binderOptions: {
+            repo: "binder-examples/jupyter-stacks-datascience",
+            ref: "master",
+        },
+        codeMirrorConfig: {
+            theme: "abcdef",
+            mode: "sos"
+        },
+        kernelOptions: {
+            name: "sos",
+            path: "./Simulation_Studies"
+        },
+        predefinedOutput: true
+    }
+    </script>
+    <script>kernelName = 'sos'</script>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="9_FineBoost.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">FineBoost (single trait ColocBoost)</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="11_Run_OPERA_Original_Proportion.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">Comparison with OPERA</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#goal">Goal</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#input">Input</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#step-1-choose-non-overlapping-regions-from-1-287-regions-used-in-other-simulations">Step 1: Choose non-overlapping regions from 1,287 regions used in other simulations</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#step-2-based-on-causal-variant-distribution-mix-the-result-by-proportion">Step 2: Based on causal variant distribution, mix the result by proportion</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#step-3-transform-individual-level-simulation-into-sumstat">Step 3: Transform individual level simulation into sumstat</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#example-output">Example output</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#step-4-transform-sumstat-into-esd-format-and-make-the-flist-summary-file">Step 4: Transform sumstat into .esd format and make the .flist summary file</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id1">Example output</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#step-5-use-smr-to-convert-esd-files-to-bsed-files-as-opera-input">Step 5: Use SMR to convert .esd files to .bsed files as OPERA input</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#step-6-exposure-qtl-meta-file-summary">Step 6: Exposure (QTL) meta file summary</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id2">Example output</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#step-7-subset-the-genome-wide-snp-plink-binary-file">Step 7: Subset the genome-wide SNP PLINK binary file</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#step-8-save-genotype-ld-metadata-in-remain-snp-ld-file">Step 8: Save genotype (LD) metadata in remain_snp_LD file</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#step-9-run-opera">Step 9: Run OPERA</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#stage-1-opera-pi-estimation">Stage 1 OPERA (pi estimation)</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#id3">Example output</a></li>
+</ul>
+</li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#stage-2-opera">Stage 2 OPERA</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#id4">Example output</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By Xuewei Cao with input from Gao Wang
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2025.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>
